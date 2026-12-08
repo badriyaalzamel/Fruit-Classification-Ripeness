@@ -1,0 +1,52 @@
+
+FRUIT CLASSIFICATION DATASET
+
+Source: Fruits-360
+URL: https://github.com/fruits-360/fruits-360-100x100
+Commit: bed1c24ee70de1569272de3882fbde88211c08b5
+License: CC BY-SA 4.0
+Author: Mihai Oltean et al.
+
+Total images: 2500
+Training: 2000
+Validation: 500
+Classes: Apple, Banana, Orange, Mango, Strawberry
+Sampling seed: 42
+
+Original Training folder used for training.
+Original Test folder used for validation.
+Peeled oranges and strawberry wedges excluded.
+Specimen separation requires verification.
+
+BANANA RIPENESS DATASET
+
+Source: BananaID
+URL: https://huggingface.co/datasets/InriaXagriscienceFM/bananaid_classification
+Reported revision: 19c13248aca96e9000f7357ec64bc17a22815f9e
+License: CC BY 4.0 (original dataset)
+
+Total images: 1472
+Training: 1188
+Validation: 284
+Classes: Unripe, Ripe, Overripe
+
+Half_Ripe category excluded.
+Cavendish variety reserved for validation.
+Other four varieties used for training.
+Individual specimen IDs unavailable.
+Downloaded revision requires confirmation.
+
+BASELINE RESULTS
+
+Fruit Classification:
+Accuracy: 20.00%
+Macro F1: 6.67%
+Predicted class: Apple (tie-breaking choice)
+
+Banana Ripeness:
+Accuracy: 43.66%
+Macro F1: 20.26%
+Predicted class: Ripe
+
+Team phone test images are excluded from
+both development datasets.

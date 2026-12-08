@@ -1,0 +1,2 @@
+Task,Baseline,Training Images,Validation Images,Predicted Class,Accuracy (%),Macro F1 (%)
+Banana Ripeness,Majority Class,1188,284,Ripe,43.66,20.26
