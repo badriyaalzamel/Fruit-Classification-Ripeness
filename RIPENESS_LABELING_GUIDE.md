@@ -17,3 +17,10 @@ To check the consistency of our labels, Badriya and Nademah will label the same 
 Agreement (%) = (Number of matching labels / 30) × 100
 
 & We will use development images for this step, not test images.
+## Reference Images
+
+| Unripe | Ripe | Overripe |
+|---|---|---|
+| ![Unripe](unripe.jpg) | ![Ripe](ripe.jpg) | ![Overripe](overripe.jpg) |
+
+We selected these examples from our training split of the [BananaID dataset](https://huggingface.co/datasets/InriaXagriscienceFM/bananaid_classification).
