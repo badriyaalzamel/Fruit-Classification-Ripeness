@@ -1,0 +1,2 @@
+task,images,accuracy,macro_f1
+fruit,500,0.826,0.8245413537677045
