@@ -47,27 +47,26 @@ The labels and dataset information are saved in `fruit_labels.csv`, `ripeness_la
 
 ## Phone Image Inventory
 
-We collected 71 pictures using our phones at supermarkets and at home. There were 51 JPG images and 20 HEIC images.
-
-We converted the images to JPG using Google Colab, nine images could not be opened, so we excluded them for now. We also checked for exact duplicates and found none.
+We collected 108 pictures using our phones at supermarkets and at home. After cleaning the images using Google Colab, nine images could not be opened and were excluded.
 
 | Description | Count |
 |---|---:|
-| Collected images | 71 |
-| Readable images | 62 |
+| Initially collected images | 71 |
+| Additional images | 37 |
+| Total collected images | 108 |
+| Readable images | 99 |
 | Unreadable images | 9 |
-| Exact duplicates | 0 |
 
-After checking and labeling the readable pictures, we obtained the following counts:
+After checking and initially labeling the readable pictures, we obtained the following counts:
 
 | Class | Current Images | Planned Test |
 |---|---:|---:|
-| Apple | 10 | 16 |
-| Banana | 18 | 36 |
-| Orange | 6 | 16 |
-| Mango | 8 | 16 |
+| Apple | 18 | 16 |
+| Banana | 28 | 36 |
+| Orange | 18 | 16 |
+| Mango | 15 | 16 |
 | Strawberry | 20 | 16 |
-| Total | 62 | 100 |
+| Total | 99 | 100 |
 
 ### Banana Ripeness
 
@@ -75,15 +74,15 @@ After checking and labeling the readable pictures, we obtained the following cou
 |---|---:|---:|
 | Unripe | 0 | 12 |
 | Ripe | 15 | 12 |
-| Overripe | 0 | 12 |
-| Uncertain | 3 | 0 |
-| Total | 18 | 36 |
+| Overripe | 9 | 12 |
+| Uncertain | 4 | 0 |
+| Total | 28 | 36 |
 
-Most of the bananas we collected were ripe. We marked three pictures as uncertain because it was difficult to tell if the dark areas were caused by bruising or overripeness.
+One difficulty we faced was finding unripe bananas in local supermarkets. Most available bananas were already ripe. We plan to collect the remaining pictures before the final evaluation.
 
-We still need more phone pictures, especially unripe and overripe bananas, we also plan to collect at least 50 separate development pictures.
+Four banana pictures were marked as uncertain because it was difficult to distinguish between bruising and overripeness.
 
-The phone image labels and counts are saved in `phone_labels.csv` and `phone_dataset_statistics.csv`.
+The updated phone image labels and statistics are saved in `combined_phone_labels.csv` and `combined_phone_statistics.csv`.
 
 The code used for dataset preparation is saved in `01_Dataset_Preparation.ipynb`.
 
@@ -97,35 +96,35 @@ We used the following rules to label banana ripeness:
 
 Our labeling guide and example pictures are available in `RIPENESS_LABELING_GUIDE.md`.
 
-We checked the phone pictures and used AI assistance for the initial labels, we will review these labels ourselves before finalizing the dataset.
+We used AI assistance for the initial phone image labels. These labels will be reviewed by the team before finalizing the dataset.
 
-Some pictures were taken from different angles of the same fruit, so we still need to record specimen IDs, bunch IDs and capture dates.
+Some pictures were taken from different angles of the same fruit, so specimen IDs, bunch IDs and capture dates still need to be verified.
 
-Two of us will independently label the same 30 development banana pictures and compare our answers.
+Two team members independently labeled the same 30 banana pictures selected from the BananaID training dataset.
 
 Agreement (%) = (Number of matching labels / 30) × 100
 
-We randomly selected 30 banana pictures from the BananaID training dataset and labeled them independently. We agreed on 21 pictures out of 30, giving a labeling agreement of 70%. We disagreed on 9 pictures, which shows that some ripeness stages are difficult to distinguish based on appearance alone. The results are saved in `labeling_agreement.csv`.
+We agreed on 21 pictures out of 30, giving a labeling agreement of 70%. We disagreed on nine pictures, which shows that some ripeness stages are difficult to distinguish based on appearance alone. The results are saved in `labeling_agreement.csv`.
 
 ## Splits
 
 We use the public datasets for training and validation.
 
-Our phone pictures are currently marked as Pending because we are still collecting and checking the data.
+Our phone pictures are currently marked as Pending because the collection and verification process is not complete.
 
-Pictures of the same fruit will be kept in the same split. We will also use separate banana bunches for development and testing.
+Pictures of the same fruit will be kept in the same split. Separate banana bunches will be used for development and testing.
 
-The test pictures will not be used for training, model selection or calibration.
+The phone pictures have not been used for training, baseline evaluation, model selection or calibration.
 
-The frozen test list and its SHA-256 hash will be generated once we finish collecting and checking the test pictures.
+The final frozen test list and its SHA-256 hash are pending additional image collection and label verification.
 
 ## Limitations
 
 The public datasets have more controlled backgrounds and lighting compared to our phone pictures.
 
-Some of our phone pictures contain other fruits in the background, and some show the same fruit from different angles.
+Some phone pictures contain other fruits in the background, and some show the same fruit from different angles.
 
-Our current phone dataset does not have enough pictures for every class, especially for banana ripeness.
+Our current phone dataset does not have enough pictures for every class, particularly unripe bananas.
 
 Different banana varieties may also look different at the same ripeness stage.
 
