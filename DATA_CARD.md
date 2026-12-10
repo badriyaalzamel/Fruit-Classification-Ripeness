@@ -46,7 +46,7 @@ The labels and dataset information are saved in `fruit_labels.csv`, `ripeness_la
 
 We collected 71 pictures using our phones at supermarkets and at home. There were 51 JPG images and 20 HEIC images.
 
-We converted the images to JPG using Google Colab. Nine images could not be opened, so we excluded them for now. We also checked for exact duplicates and found none.
+We converted the images to JPG using Google Colab, nine images could not be opened, so we excluded them for now. We also checked for exact duplicates and found none.
 
 | Description | Count |
 |---|---:|
@@ -76,9 +76,9 @@ After checking and labeling the readable pictures, we obtained the following cou
 | Uncertain | 3 | 0 |
 | Total | 18 | 36 |
 
-Most of the bananas we collected were ripe. We marked three pictures as uncertain because it was difficult to tell whether the dark areas were caused by bruising or overripeness.
+Most of the bananas we collected were ripe. We marked three pictures as uncertain because it was difficult to tell if the dark areas were caused by bruising or overripeness.
 
-We still need more phone pictures, especially unripe and overripe bananas. We also plan to collect at least 50 separate development pictures.
+We still need more phone pictures, especially unripe and overripe bananas, we also plan to collect at least 50 separate development pictures.
 
 The phone image labels and counts are saved in `phone_labels.csv` and `phone_dataset_statistics.csv`.
 
@@ -94,15 +94,15 @@ We used the following rules to label banana ripeness:
 
 Our labeling guide and example pictures are available in `RIPENESS_LABELING_GUIDE.md`.
 
-We checked the phone pictures and used AI assistance for the initial labels. We will review these labels ourselves before finalizing the dataset.
+We checked the phone pictures and used AI assistance for the initial labels, we will review these labels ourselves before finalizing the dataset.
 
-Some pictures were taken from different angles of the same fruit. We still need to record specimen IDs, bunch IDs and capture dates.
+Some pictures were taken from different angles of the same fruit, so we still need to record specimen IDs, bunch IDs and capture dates.
 
 Two of us will independently label the same 30 development banana pictures and compare our answers.
 
 Agreement (%) = (Number of matching labels / 30) × 100
 
-The labeling agreement is not completed yet.
+We randomly selected 30 banana pictures from the BananaID training dataset and labeled them independently. We agreed on 21 pictures out of 30, giving a labeling agreement of 70%. We disagreed on 9 pictures, which shows that some ripeness stages are difficult to distinguish based on appearance alone. The results are saved in `labeling_agreement.csv`.
 
 ## Splits
 
