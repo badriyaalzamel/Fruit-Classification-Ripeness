@@ -29,7 +29,10 @@ We used Fruits-360 for fruit classification. We selected 2,500 images from five 
 Since Fruits-360 does not have ripeness labels, we used BananaID for banana ripeness classification. We removed the Half_Ripe class because our project focuses on three ripeness stages.
 
 - Source: https://huggingface.co/datasets/InriaXagriscienceFM/bananaid_classification
-- License: Pending confirmation.
+- License: CC BY 4.0
+- Original dataset: https://data.mendeley.com/datasets/h6n5srjjyw/1
+- DOI: 10.17632/h6n5srjjyw.1
+- Authors: Siti Mutrofin, Chastine Fatichah, Anny Yuniarti and Eko Setiawan (2025).
 
 | Class | Training | Validation | Total |
 |---|---:|---:|---:|
