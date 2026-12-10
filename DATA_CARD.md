@@ -108,16 +108,9 @@ We agreed on 21 pictures out of 30, giving a labeling agreement of 70%. We disag
 
 ## Splits
 
-We use the public datasets for training and validation.
+We prepared a temporary test manifest containing 84 phone pictures based on our planned class distribution. The four pictures with uncertain ripeness labels were excluded.
 
-Our phone pictures are currently marked as Pending because the collection and verification process is not complete.
-
-Pictures of the same fruit will be kept in the same split. Separate banana bunches will be used for development and testing.
-
-The phone pictures have not been used for training, baseline evaluation, model selection or calibration.
-
-The final frozen test list and its SHA-256 hash are pending additional image collection and label verification.
-
+The temporary test list and its SHA-256 hash are saved in `temporary_test_manifest.csv` and `temporary_test_sha256.txt`. The remaining 16 pictures will be collected, and the labels and specimen groups will be verified before generating the final frozen test set and its hash.
 ## Limitations
 
 The public datasets have more controlled backgrounds and lighting compared to our phone pictures.
