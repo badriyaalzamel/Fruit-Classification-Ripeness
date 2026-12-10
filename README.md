@@ -114,7 +114,10 @@ Pictures of the same fruit will be kept in the same split. Separate banana bunch
 
 Once the test collection is complete and verified, we will use `prepare_test.py` to generate the frozen test manifest and SHA-256 hash.
 
-The phone pictures have not been used for training or baseline evaluation. The test images will not be used for training, model selection or calibration.
+The phone pictures have not been used for training or baseline evaluation. The test images will not be used for training, model selection. The temporary test list and its hash are available in:
+
+- `temporary_test_manifest.csv`
+- `temporary_test_sha256.txt`
 
 ## Current Status
 
@@ -126,9 +129,9 @@ The phone pictures have not been used for training or baseline evaluation. The t
 - Ripeness labeling guide: Completed.
 - Independent labeling agreement: Completed.
 - Additional phone image collection: In progress.
-- Final label and specimen verification: Pending.
-- Final dataset splitting: Pending.
-- Frozen test manifest and SHA-256 hash: Pending.
+- Temporary test manifest (84 images): Completed.
+- Temporary SHA-256 hash: Completed.
+- Final frozen test set (100 images): Pending additional collection and verification.
 
 ## Next Steps
 
