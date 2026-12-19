@@ -1,0 +1,125 @@
+review_id,filename,image_index,actual,ResNet18_predicted,visible_bruise,review_notes,review_method
+R001,Cavendish_Ripe_Bottom_0001.jpg,1096,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R002,Cavendish_Ripe_Bottom_0002.jpg,1097,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R003,Cavendish_Ripe_Bottom_0003.jpg,1098,Ripe,Ripe,Yes,Concentrated brown patch in the middle; model still predicted Ripe.,AI-assisted visual screening of saved contact sheets
+R004,Cavendish_Ripe_Bottom_0004.jpg,1099,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R005,Cavendish_Ripe_Bottom_0005.jpg,1100,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R006,Cavendish_Ripe_Bottom_0006.jpg,1101,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R007,Cavendish_Ripe_Bottom_0007.jpg,1102,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R008,Cavendish_Ripe_Bottom_0008.jpg,1103,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R009,Cavendish_Ripe_Bottom_0009.jpg,1104,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R010,Cavendish_Ripe_Bottom_0010.jpg,1105,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R011,Cavendish_Ripe_Bottom_0011.jpg,1106,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R012,Cavendish_Ripe_Bottom_0012.jpg,1107,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R013,Cavendish_Ripe_Bottom_0013.jpg,1108,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R014,Cavendish_Ripe_Bottom_0014.jpg,1109,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R015,Cavendish_Ripe_Bottom_0015.jpg,1110,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R016,Cavendish_Ripe_Bottom_0016.jpg,1111,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R017,Cavendish_Ripe_Bottom_0017.jpg,1112,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R018,Cavendish_Ripe_Bottom_0018.jpg,1113,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R019,Cavendish_Ripe_Bottom_0019.jpg,1114,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R020,Cavendish_Ripe_Bottom_0020.jpg,1115,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R021,Cavendish_Ripe_Bottom_0021.jpg,1116,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R022,Cavendish_Ripe_Bottom_0022.jpg,1117,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R023,Cavendish_Ripe_Bottom_0023.jpg,1118,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R024,Cavendish_Ripe_Bottom_0024.jpg,1119,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R025,Cavendish_Ripe_Bottom_0025.jpg,1120,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R026,Cavendish_Ripe_Bottom_0026.jpg,1121,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R027,Cavendish_Ripe_Bottom_0027.jpg,1122,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R028,Cavendish_Ripe_Bottom_0028.jpg,1123,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R029,Cavendish_Ripe_Bottom_0029.jpg,1124,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R030,Cavendish_Ripe_Bottom_0030.jpg,1125,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R031,Cavendish_Ripe_Bottom_0031.jpg,1126,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R032,Cavendish_Ripe_Left_0001.jpg,1127,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R033,Cavendish_Ripe_Left_0002.jpg,1128,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R034,Cavendish_Ripe_Left_0003.jpg,1129,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R035,Cavendish_Ripe_Left_0004.jpg,1130,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R036,Cavendish_Ripe_Left_0005.jpg,1131,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R037,Cavendish_Ripe_Left_0006.jpg,1132,Ripe,Overripe,Yes,Localized cluster of dark marks near the right bend.,AI-assisted visual screening of saved contact sheets
+R038,Cavendish_Ripe_Left_0007.jpg,1133,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R039,Cavendish_Ripe_Left_0008.jpg,1134,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R040,Cavendish_Ripe_Left_0009.jpg,1135,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R041,Cavendish_Ripe_Left_0010.jpg,1136,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R042,Cavendish_Ripe_Left_0011.jpg,1137,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R043,Cavendish_Ripe_Left_0012.jpg,1138,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R044,Cavendish_Ripe_Left_0013.jpg,1139,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R045,Cavendish_Ripe_Left_0014.jpg,1140,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R046,Cavendish_Ripe_Left_0015.jpg,1141,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R047,Cavendish_Ripe_Left_0016.jpg,1142,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R048,Cavendish_Ripe_Left_0017.jpg,1143,Ripe,Overripe,Uncertain,Several thin scratches and marks; bruising unclear.,AI-assisted visual screening of saved contact sheets
+R049,Cavendish_Ripe_Left_0018.jpg,1144,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R050,Cavendish_Ripe_Left_0019.jpg,1145,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R051,Cavendish_Ripe_Left_0020.jpg,1146,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R052,Cavendish_Ripe_Left_0021.jpg,1147,Ripe,Overripe,Uncertain,Dark edge marks near right bend; bruising unclear.,AI-assisted visual screening of saved contact sheets
+R053,Cavendish_Ripe_Left_0022.jpg,1148,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R054,Cavendish_Ripe_Left_0023.jpg,1149,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R055,Cavendish_Ripe_Left_0024.jpg,1150,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R056,Cavendish_Ripe_Left_0025.jpg,1151,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R057,Cavendish_Ripe_Left_0026.jpg,1152,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R058,Cavendish_Ripe_Left_0027.jpg,1153,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R059,Cavendish_Ripe_Left_0028.jpg,1154,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R060,Cavendish_Ripe_Left_0029.jpg,1155,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R061,Cavendish_Ripe_Left_0030.jpg,1156,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R062,Cavendish_Ripe_Left_0031.jpg,1157,Ripe,Overripe,Yes,Localized dark marks along lower peel.,AI-assisted visual screening of saved contact sheets
+R063,Cavendish_Ripe_Right_0001.jpg,1158,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R064,Cavendish_Ripe_Right_0002.jpg,1159,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R065,Cavendish_Ripe_Right_0003.jpg,1160,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R066,Cavendish_Ripe_Right_0004.jpg,1161,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R067,Cavendish_Ripe_Right_0005.jpg,1162,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R068,Cavendish_Ripe_Right_0006.jpg,1163,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R069,Cavendish_Ripe_Right_0007.jpg,1164,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R070,Cavendish_Ripe_Right_0008.jpg,1165,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R071,Cavendish_Ripe_Right_0009.jpg,1166,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R072,Cavendish_Ripe_Right_0010.jpg,1167,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R073,Cavendish_Ripe_Right_0011.jpg,1168,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R074,Cavendish_Ripe_Right_0012.jpg,1169,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R075,Cavendish_Ripe_Right_0013.jpg,1170,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R076,Cavendish_Ripe_Right_0014.jpg,1171,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R077,Cavendish_Ripe_Right_0015.jpg,1172,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R078,Cavendish_Ripe_Right_0016.jpg,1173,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R079,Cavendish_Ripe_Right_0017.jpg,1174,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R080,Cavendish_Ripe_Right_0018.jpg,1175,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R081,Cavendish_Ripe_Right_0019.jpg,1176,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R082,Cavendish_Ripe_Right_0020.jpg,1177,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R083,Cavendish_Ripe_Right_0021.jpg,1178,Ripe,Overripe,Uncertain,Diffuse darkening and shadow; distinct bruise not clear.,AI-assisted visual screening of saved contact sheets
+R084,Cavendish_Ripe_Right_0022.jpg,1179,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R085,Cavendish_Ripe_Right_0023.jpg,1180,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R086,Cavendish_Ripe_Right_0024.jpg,1181,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R087,Cavendish_Ripe_Right_0025.jpg,1182,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R088,Cavendish_Ripe_Right_0026.jpg,1183,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R089,Cavendish_Ripe_Right_0027.jpg,1184,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R090,Cavendish_Ripe_Right_0028.jpg,1185,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R091,Cavendish_Ripe_Right_0029.jpg,1186,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R092,Cavendish_Ripe_Right_0030.jpg,1187,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R093,Cavendish_Ripe_Right_0031.jpg,1188,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R094,Cavendish_Ripe_Top_0001.jpg,1189,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R095,Cavendish_Ripe_Top_0002.jpg,1190,Ripe,Overripe,Yes,"Dark, irregular discoloration near the right end extending onto the peel.",AI-assisted visual screening of saved contact sheets
+R096,Cavendish_Ripe_Top_0003.jpg,1191,Ripe,Overripe,Yes,Dark patch extending onto the peel from the right end.,AI-assisted visual screening of saved contact sheets
+R097,Cavendish_Ripe_Top_0004.jpg,1192,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R098,Cavendish_Ripe_Top_0005.jpg,1193,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R099,Cavendish_Ripe_Top_0006.jpg,1194,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R100,Cavendish_Ripe_Top_0007.jpg,1195,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R101,Cavendish_Ripe_Top_0008.jpg,1196,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R102,Cavendish_Ripe_Top_0009.jpg,1197,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R103,Cavendish_Ripe_Top_0010.jpg,1198,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R104,Cavendish_Ripe_Top_0011.jpg,1199,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R105,Cavendish_Ripe_Top_0012.jpg,1200,Ripe,Ripe,Yes,Visible localized dark patch or concentrated irregular marks on peel.,AI-assisted visual screening of saved contact sheets
+R106,Cavendish_Ripe_Top_0013.jpg,1201,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R107,Cavendish_Ripe_Top_0014.jpg,1202,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R108,Cavendish_Ripe_Top_0015.jpg,1203,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R109,Cavendish_Ripe_Top_0016.jpg,1204,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R110,Cavendish_Ripe_Top_0017.jpg,1205,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R111,Cavendish_Ripe_Top_0018.jpg,1206,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R112,Cavendish_Ripe_Top_0019.jpg,1207,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R113,Cavendish_Ripe_Top_0020.jpg,1208,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R114,Cavendish_Ripe_Top_0021.jpg,1209,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R115,Cavendish_Ripe_Top_0022.jpg,1210,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R116,Cavendish_Ripe_Top_0023.jpg,1211,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R117,Cavendish_Ripe_Top_0024.jpg,1212,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R118,Cavendish_Ripe_Top_0025.jpg,1213,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R119,Cavendish_Ripe_Top_0026.jpg,1214,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R120,Cavendish_Ripe_Top_0027.jpg,1215,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R121,Cavendish_Ripe_Top_0028.jpg,1216,Ripe,Ripe,Uncertain,"Small spots, scratches, edge marks, diffuse discoloration or low detail; unclear.",AI-assisted visual screening of saved contact sheets
+R122,Cavendish_Ripe_Top_0029.jpg,1217,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R123,Cavendish_Ripe_Top_0030.jpg,1218,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets
+R124,Cavendish_Ripe_Top_0031.jpg,1219,Ripe,Ripe,No,No obvious localized bruise-like patch visible.,AI-assisted visual screening of saved contact sheets

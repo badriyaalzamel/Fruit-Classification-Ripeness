@@ -1,0 +1,4 @@
+visible_bruise,images,predicted_overripe,error_rate_percent
+Yes,24,4,16.67
+No,39,0,0.0
+Uncertain,61,3,4.92
